@@ -1,2 +1,3 @@
-print("Esta es una app del tiempo, pero de momento solo me dice citas famosas")
+from functions import bucle_para_menu
 
+bucle_para_menu()
